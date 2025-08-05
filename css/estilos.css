@@ -1,0 +1,20 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f4f4;
+}
+
+.seccion-deporte {
+  padding: 60px 0;
+}
+
+.seccion-deporte img {
+  max-width: 100%;
+  height: auto;
+  border: 5px solid #ddd;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.seccion-deporte img:hover {
+  transform: scale(1.05);
+}
